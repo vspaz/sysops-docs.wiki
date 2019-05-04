@@ -1,1 +1,1 @@
-Welcome to Collection of SysOps/SRE how-tos && recipes
+Welcome to Collection of SysOps How-tos && Recipes
