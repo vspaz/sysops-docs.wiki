@@ -20,4 +20,5 @@ sudo virt-manager start virt manager
 see: 
 - https://help.ubuntu.com/community/KVM/VirtManager 
 - https://virt-manager.org/
+
 for more detail.
