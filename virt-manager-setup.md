@@ -14,7 +14,7 @@ sudo cp Downloads/some_os_image.iso /var/lib/libvirt/images/
 ```
 run virt manager
 ```
-sudo virt-manager start virt manager
+sudo virt-manager
 ```
 
 see: 
